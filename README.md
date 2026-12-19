@@ -22,7 +22,7 @@ For local use, create a Python 3.12 environment, install the packages with `pyth
 
 Each row averages three cooler settings. Each round trains on 200 cycles and tests on 100 cycles from the held-out setting. The CSVs store fractions. The two-qubit noise CSV uses percentages for accuracy and recall.
 
-![Model performance](results/Model_Performance_Comparison.png)
+![Model performance](Model_Performance_Comparison.png)
 
 Across 150 leaking and 150 leak-free test cycles, QSVC detected 126 leaks and raised 49 false alarms. The default SVM detected 96 and raised 20 false alarms. That trade-off explains how a substantial recall difference produced only one additional correct prediction. Random Forest led overall.
 
@@ -36,5 +36,21 @@ The noise experiment keeps the two-qubit training kernel fixed and changes only 
 
 - [Condition monitoring of hydraulic systems](https://doi.org/10.24432/C5CW21), Helwig, Pignanelli and Schütze, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The notebook summarizes FS1 and combines weak and severe leakage.
 - Quantum Computing Projects Handbook, Project 20. Industrial adaptation of the quantum classifier project.
+
+## Quantum Circuit Architecture
+
+![Quantum Circuit](Quantum_Circuit.png)
+
+## Quantum Kernel Similarity Matrix
+
+![Quantum Kernel](Quantum_Kernel_Heatmap.png)
+
+## Model Validation
+
+![Validation](Validation.png)
+
+## Quantum Noise Analysis
+
+![Quantum Noise](QFault_Noise.png)
 - [Qiskit Machine Learning](https://github.com/qiskit-community/qiskit-machine-learning) and [Qiskit Aer](https://github.com/Qiskit/qiskit-aer).
 - ChatGPT helped draft code, run simulations, check results and prepare documentation.
