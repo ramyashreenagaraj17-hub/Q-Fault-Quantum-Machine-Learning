@@ -1,0 +1,4 @@
+Mode,Mean diagonal,Accuracy
+Shots,1.0,0.8
+Noisy,0.86268310546875,0.7666666666666667
+Normalized,1.0,0.8
